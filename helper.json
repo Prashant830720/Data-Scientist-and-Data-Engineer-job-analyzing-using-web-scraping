@@ -1,0 +1,16 @@
+{
+  "bachelor": ["bachelor", "bachelors", "b.tech", "b.e", "b.sc", "beng", "b eng", "b.s", "b.s.", "undergraduate"],
+  "master": ["master", "m.tech", "m.e", "mba", "m.sc", "msc", "ms", "pg", "postgraduate", "m.eng", "m eng", "m.s.", "m.s"],
+  "phd": ["phd", "ph.d", "doctorate", "doctoral", "ph.d.", "d.phil"],
+  "python": ["python", "py"],
+  "sql": ["sql", "structured query language"],
+  "nosql": ["nosql", "no sql", "mongo", "mongodb", "cassandra", "redis", "dynamodb"],
+  "r": ["r programming", "r language", "r"],
+  "excel": ["excel", "ms excel", "advanced excel"],
+  "vba": ["vba", "visual basic for applications"],
+  "powerbi": ["powerbi", "power bi", "power-bi"],
+  "tableau": ["tableau"],
+  "sas": ["sas"],
+  "git": ["git", "github", "gitlab"],
+  "matlab": ["matlab"]
+}
